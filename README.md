@@ -1,6 +1,6 @@
 # Stiaan Terblanche
 
-🏪 Retail Business Owner turned Cloud Engineer | 2x AWS Certified Professional
+🏪 Retail Business Owner turned Cloud Engineer | 2x AWS Certified
 
 ## About Me
 
