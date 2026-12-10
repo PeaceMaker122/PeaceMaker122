@@ -2,6 +2,8 @@
 
 🏪 Retail Business Owner turned Cloud Engineer | 2x AWS Certified
 
+📍 Mossel Bay, relocating to Cape Town · **Open to Cloud, DevOps, Platform and SRE roles** (on-site or hybrid in the Western Cape, or remote) · 🎥 [3-minute video intro](https://www.loom.com/share/2c24764614f74ce48a4fa770d69beb8f)
+
 ## About Me
 
 I'm an AWS Cloud Engineer (AWS Certified Solutions Architect - Associate) with a focus on IaC, CI/CD and cloud security, plus AI on AWS. Before moving into cloud, I spent 7 years running a retail business and a nationwide e-commerce operation, which taught me to solve real problems under real constraints: budget, time, and things breaking at the worst moment.
@@ -93,6 +95,7 @@ A freelance client project: deploying a Next.js static portfolio site on AWS wit
 | GitHub   | https://github.com/PeaceMaker122 |
 | Medium   | https://medium.com/@PeaceMaker122 |
 | LinkedIn | https://www.linkedin.com/in/stiaan-terblanche |
+| Video intro (3 min) | https://www.loom.com/share/2c24764614f74ce48a4fa770d69beb8f |
 
 ## How to Reach Me
 
