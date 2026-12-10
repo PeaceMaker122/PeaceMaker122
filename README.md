@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm an AWS Cloud Engineer (AWS Certified Solutions Architect - Associate) focused on Cloud Security and AI. Before moving into cloud, I spent 7 years running a retail business and a nationwide e-commerce operation, which taught me to solve real problems under real constraints: budget, time, and things breaking at the worst moment.
+I'm an AWS Cloud Engineer (AWS Certified Solutions Architect - Associate) with a focus on IaC, CI/CD and cloud security, plus AI on AWS. Before moving into cloud, I spent 7 years running a retail business and a nationwide e-commerce operation, which taught me to solve real problems under real constraints: budget, time, and things breaking at the worst moment.
 
 I bring that same ownership mindset to cloud: infrastructure that is secure by design, cost-aware, and proven through deliberate failure tests, and AI that supports human decisions instead of replacing them.
 
